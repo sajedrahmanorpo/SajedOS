@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="SajedOS logo">
+  <rect x="8" y="8" width="144" height="144" rx="40" fill="#063F3E"/>
+  <circle cx="80" cy="80" r="36" fill="none" stroke="#EDF5EF" stroke-width="10"/>
+  <circle cx="80" cy="80" r="12" fill="#EDF5EF"/>
+  <path d="M80 24v20M80 116v20M24 80h20M116 80h20" stroke="#EDF5EF" stroke-width="10" stroke-linecap="round"/>
+</svg>
